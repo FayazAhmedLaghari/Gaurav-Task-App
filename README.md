@@ -1,6 +1,6 @@
 # Document Scanner (Flutter Technical Assignment)
 
-**Repository:** [github.com/YOUR_USERNAME/gaurav_task_app](https://github.com/YOUR_USERNAME/gaurav_task_app) *(replace with your GitHub URL after push)*
+**Repository:** [github.com/FayazAhmedLaghari/Gaurav-Task-App](https://github.com/FayazAhmedLaghari/Gaurav-Task-App)
 
 Mobile app that scans credit/debit cards and bank passbooks using on-device OCR (Google ML Kit) and **custom, hand-written parsing logic** (no parsing libraries).
 ## Features
